@@ -1,6 +1,8 @@
 # ldapinator
 _A totally small-time LDAP administration tool for your home network_
 
+[![Build](https://github.com/DavesCodeMusings/ldapinator/actions/workflows/docker-image.yml/badge.svg?branch=main)](https://github.com/DavesCodeMusings/ldapinator/actions/workflows/docker-image.yml)
+
 ## What is it?
 ldapinator is a web-based administration tool for small LDAP installations. Think OpenLDAP running on a Linux machine in your basement. It's not for big enterprisey stuff.
 
